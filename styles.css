@@ -1,0 +1,77 @@
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+nav ul li:first-child a{
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color:  #007BFF;
+    text-decoration: underline;
+}
+
+nav ul li a:hover{
+    color:  #6C757D;
+}
+h1{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+h1::first-letter{
+    color:#DC3545 ;
+    font-size: 3rem;
+}
+
+h1::first-line{
+    background-color: #FFF3CD;
+}
+
+.card{
+    padding: 20px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    transition: background-color 0.3s;
+    position: relative;
+}
+
+.card:hover{
+    background-color:#F8F9FA ;
+}
+
+.card h2:hover::before{
+    color: #FFC107;
+}
+
+.card h2::before{
+    content: "★ ";
+    
+}
+.card h2::after{
+    content: "✓ ";
+}
+.card:nth-of-type(2){
+    border: 3px solid  #28A745;
+}
+
+input{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+input:focus{ 
+    border: 3px solid #007BFF;
+    outline: none;
+}
+input::selection{
+    background: #28A745;
+    color: #FFFFFF;
+}
